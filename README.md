@@ -41,5 +41,5 @@ A fully functional, real‑time decentralized application (DApp) built for the *
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/arc-dapp.git
+git clone https://github.com/aziz0021/Arc-Pay.git
 cd arc-dapp
